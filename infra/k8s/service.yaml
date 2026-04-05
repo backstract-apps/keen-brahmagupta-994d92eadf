@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: keen-brahmagupta-994d92eadf-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: keen-brahmagupta-994d92eadf
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
